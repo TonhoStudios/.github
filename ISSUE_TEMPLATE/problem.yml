@@ -1,0 +1,16 @@
+name: Problem in a tool or a workflow
+description: For spark-tools, or a build or publishing workflow. / Para o spark-tools, ou um workflow de compilação ou publicação.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong? / O que está errado?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce / Como reproduzir
+      description: Spark version and system, or the workflow run. Remove personal data. / Versão do Spark e sistema, ou a execução do workflow. Tire dados pessoais.
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem in Spark Browser itself / Problema no próprio Spark
+    url: https://github.com/BadTonho/SparkBrowser/issues
+    about: Bugs and ideas for the browser go to the SparkBrowser repository. / Bugs e ideias do navegador vão para o repositório SparkBrowser.
+  - name: Security problem / Problema de segurança
+    url: https://github.com/TonhoStudios/.github/blob/main/SECURITY.md
+    about: Never in a public issue. Use private vulnerability reporting. / Nunca numa issue pública. Use o relato privado de vulnerabilidades.

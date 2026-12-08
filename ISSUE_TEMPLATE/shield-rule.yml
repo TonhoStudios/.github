@@ -1,0 +1,35 @@
+name: Ad not blocked or site broken by the shield
+description: For spark-filters. An ad Spark's shield misses, or a page it breaks. / Um anúncio que o escudo deixa passar, ou uma página que ele quebra.
+labels: [rules]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happens? / O que acontece?
+      options:
+        - An ad is shown / Um anúncio aparece
+        - A YouTube ad plays or is not skipped / Um anúncio do YouTube toca ou não é pulado
+        - The shield breaks part of the page / O escudo quebra parte da página
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Page address / Endereço da página
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it / Como ver o problema
+      description: What you did, and what you saw. A screenshot helps. Remove personal data. / O que você fez e o que viu. Um print ajuda. Tire dados pessoais.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Spark version and system / Versão do Spark e sistema
+      placeholder: 0.2.2, Windows 11
+    validations:
+      required: true
